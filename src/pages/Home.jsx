@@ -17,6 +17,26 @@ function Home() {
     <>
       <HeroSection />
       <StatsStrip />
+      <section className="container py-5">
+        <div className="row justify-content-center text-center">
+          <div className="col-12 col-lg-8">
+            <SectionHeading title="Who we are" />
+            <p className="lead">
+              Since 1998, Ultimate Guitar has become a worldwide online music community, 
+              offering over 2000000 tabs, chords and lyrics for guitar, bass and ukulele 
+              for more than 30 million people. As a beginner learning open chords or a more 
+              advanced musician fine-tuning a backing track, we ensure that key musical 
+              resources are clearly visible and not obscured. The Ultimate Guitar Rehaul 
+              homepage has been designed by Brix Lander Palac. It was created as an individual 
+              project to improve site usability, legibility and ease of access to popular song 
+              and feature content.
+            </p>
+            <Link to="/about" className="btn btn-outline-primary">
+              Read our story
+            </Link>
+          </div>
+        </div>
+      </section>
 
       <section className="container py-5">
         <SectionHeading title="What you can do here" subtitle="Everything a guitarist needs to learn and play." />
