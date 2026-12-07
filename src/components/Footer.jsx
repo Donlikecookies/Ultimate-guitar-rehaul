@@ -20,8 +20,7 @@ function Footer() {
           ))}
         </ul>
         <small className="text-secondary text-center">
-          © {currentYear} Ultimate Guitar Rehaul. A student redesign project, not affiliated with Ultimate Guitar.
-        </small>
+          © {currentYear} Ultimate Guitar Rehaul. Designed by Brix Lander Palac as a student redesign project, not affiliated with Ultimate Guitar.        </small>
       </div>
     </footer>
   )
