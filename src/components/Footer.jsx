@@ -8,7 +8,7 @@ function Footer() {
     <footer className="bg-dark text-light py-4 mt-5">
       <div className="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
         <Link to="/" className="fw-bold text-light text-decoration-none">
-          UG Rehaul
+          Ultimate Guitar Rehaul
         </Link>
         <ul className="nav">
           {navLinks.map((link) => (
@@ -20,7 +20,7 @@ function Footer() {
           ))}
         </ul>
         <small className="text-secondary text-center">
-          © {currentYear} UG Rehaul. A student redesign project, not affiliated with Ultimate Guitar.
+          © {currentYear} Ultimate Guitar Rehaul. A student redesign project, not affiliated with Ultimate Guitar.
         </small>
       </div>
     </footer>

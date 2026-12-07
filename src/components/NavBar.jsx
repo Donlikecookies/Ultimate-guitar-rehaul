@@ -10,8 +10,8 @@ function NavBar() {
   return (
     <nav className="navbar navbar-expand-lg sticky-top bg-dark" data-bs-theme="dark">
       <div className="container">
-        <NavLink className="navbar-brand fw-bold" to="/" onClick={closeMenu}>
-          UG Rehaul
+        <NavLink className="navbar-brand fw-bold text-wrap" to="/" onClick={closeMenu}>
+          Ultimate Guitar Rehaul
         </NavLink>
 
         <button
