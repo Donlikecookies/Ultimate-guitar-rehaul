@@ -59,7 +59,7 @@ function TabDetail() {
               <h3 className="h6">Chords used</h3>
               <div className="d-flex flex-wrap gap-2">
                 {tab.chords.map((chord) => (
-                  <span className="badge text-bg-primary fs-6" key={chord}>
+                  <span className="badge text-bg-warning fs-6" key={chord}>
                     {chord}
                   </span>
                 ))}
